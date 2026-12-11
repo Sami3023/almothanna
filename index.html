@@ -1,0 +1,117 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>دليل التعليم المدمج</title>
+<meta name="claude:search" content="صفحة عربية بسيطة تحدد المدرسة الحاضرة حضوريًا في مبنى مدرسي مشترك بين مدرستين وفق دورة تناوب عشرة أيام. تدخل اسمي المدرستين ثم تعرض نتيجة اليوم أو تاريخ محدد أو جدول أسبوع كامل مع الإجازات. ألوان خضراء وفيروزية وزرقاء، وتشبه أدلة التقويم الدراسي والتعليم المدمج.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f7f5;--card:#fff;--tx:#12343b;--line:#d5e5e1;--pri:#0a7d4f;--pri2:#13a5a0;--host:#0a7d4f;--hostbg:#e2f5eb;--guest:#1f6fb2;--guestbg:#e3effa;--hol:#a8650f;--holbg:#fdf0d8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1b1d;--card:#15292c;--tx:#e6f2f0;--line:#2a4448;--host:#5fd6a0;--hostbg:#0f3a2a;--guest:#7cbcf2;--guestbg:#12304a;--hol:#f0b95a;--holbg:#3b2f12}}
+:root[data-theme=dark]{--bg:#0e1b1d;--card:#15292c;--tx:#e6f2f0;--line:#2a4448;--host:#5fd6a0;--hostbg:#0f3a2a;--guest:#7cbcf2;--guestbg:#12304a;--hol:#f0b95a;--holbg:#3b2f12}
+*{box-sizing:border-box}html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100%;font-family:Tajawal,system-ui,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--tx)}
+.w{max-width:720px;margin:auto;padding:16px}
+header{background:linear-gradient(135deg,var(--pri),var(--pri2) 60%,#1f6fb2);color:#fff;border-radius:20px;padding:26px 18px;text-align:center}
+h1{margin:0 0 6px;font-size:1.9rem}header p{margin:0;font-size:1.05rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-top:14px}
+label{display:block;font-weight:700;margin:10px 0 6px}
+input{width:100%;font:inherit;font-size:1.1rem;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--tx)}
+input:focus{outline:none;border-color:var(--pri2)}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;color:inherit}
+.go{width:100%;margin-top:14px;padding:15px;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;font-size:1.15rem;font-weight:800}
+.err{color:var(--hol);font-weight:700;margin:8px 0 0;min-height:1em}
+.tabs{display:flex;gap:6px;background:var(--line);padding:5px;border-radius:14px}
+.tabs button{flex:1;padding:11px 4px;background:none;font-weight:700}
+.tabs .on{background:var(--card);box-shadow:0 1px 4px #0003;color:var(--pri)}
+.hd{font-weight:800;margin:14px 0 4px;line-height:1.7}small{display:block;font-weight:400;opacity:.85}
+.main,.side,.row{border:2px solid;border-radius:16px;animation:f .25s}
+@keyframes f{from{opacity:0;transform:translateY(6px)}}
+.main{padding:18px;margin-top:10px}.main b{display:block;font-size:2.1rem;line-height:1.35;margin-top:4px}
+.side{padding:12px 18px;margin-top:10px;border-width:1px}.side b{font-size:1.2rem}
+.host{background:var(--hostbg);color:var(--host);border-color:var(--host)}
+.guest{background:var(--guestbg);color:var(--guest);border-color:var(--guest)}
+.hol{background:var(--holbg);color:var(--hol);border-color:var(--hol)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;margin-top:8px}
+.row .s{text-align:left;font-size:1.15rem}.row .s b{font-weight:800}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.nav button{padding:10px 12px;background:var(--hostbg);color:var(--host);font-weight:700}
+.nav button:disabled{opacity:.35;cursor:default}.nav span{font-size:.9rem;text-align:center;font-weight:700}
+.rst{width:100%;margin-top:10px;padding:12px;background:none;border:2px solid var(--line);font-weight:700}.cr{text-align:center;margin:18px 0 8px;font-size:.9rem;opacity:.85;line-height:1.8}.share{display:block;margin:16px auto 0;padding:9px 18px;background:none;border:1px solid var(--line)}
+[hidden]{display:none!important}
+@media print{.in p,.tabs,.nav button,.share,#dp,#go,#rst,header p,.err{display:none!important}body{background:#fff;color:#000}.card{border:0}}
+</style></head><body><div class="w">
+<header><h1>دليل التعليم المدمج</h1><p>اعرف المدرسة الموجودة حضوريًا في المبنى</p></header>
+<div class="card in"><label for="a">اسم المدرسة الأساسية (المستضيفة)</label><input id="a" autocomplete="off">
+<label for="b">اسم المدرسة المستضافة</label><input id="b" autocomplete="off">
+<button class="go" id="go">إظهار النتيجة</button><button class="rst" id="rst" hidden>مسح البيانات والبدء من جديد</button><p class="err" id="err"></p></div>
+<div class="card" id="res" hidden>
+<div class="tabs"><button data-m="today">نتيجة اليوم</button><button data-m="date">يوم محدد</button><button data-m="week">أسبوع كامل</button></div>
+<div id="dp" hidden style="margin-top:12px"><input type="date" id="d"><button class="go" id="dg">عرض النتيجة</button></div>
+<div id="out"></div></div>
+<button class="share" id="sh">مشاركة الرابط</button><p class="err" id="toast" style="text-align:center"></p>
+<footer class="cr">إعداد / سامي الشهيل<br>© جميع الحقوق محفوظة</footer>
+</div>
+<script>
+const DAY=864e5,toN=s=>{const[y,m,d]=s.split('-').map(Number);return Date.UTC(y,m-1,d)/DAY},
+fromN=n=>new Date(n*DAY).toISOString().slice(0,10),dow=n=>new Date(n*DAY).getUTCDay(),
+addDays=(s,k)=>fromN(toN(s)+k),
+weekStart=s=>{const n=toN(s),w=dow(n);return fromN(w>4?n+7-w:n-w)};
+// الإعدادات القابلة للتعديل: type='continue' (العداد مستمر) أو 'pause' (العداد متوقف)
+const CONFIG={yearStart:'2026-08-23',yearEnd:'2027-06-24',
+cycle:['host','host','host','guest','guest','guest','guest','guest','host','host'],
+semesters:[{start:'2026-08-23',starter:'guest'},{start:'2027-01-17',starter:'host'}],
+holidays:[
+{name:'إجازة اليوم الوطني',from:'2026-09-23',to:'2026-09-26',type:'continue'},
+{name:'إجازة الخريف',from:'2026-11-20',to:'2026-11-28',type:'pause'},
+{name:'إجازة منتصف العام',from:'2027-01-08',to:'2027-01-16',type:'pause'},
+{name:'إجازة يوم التأسيس',from:'2027-02-19',to:'2027-02-22',type:'continue'},
+{name:'إجازة عيد الفطر',from:'2027-02-26',to:'2027-03-13',type:'pause'},
+{name:'إجازة عيد الأضحى',from:'2027-05-07',to:'2027-05-22',type:'pause'}]};
+function resolve(iso,cfg=CONFIG){
+ const n=toN(iso),w=dow(n),o={date:iso,weekday:w,status:'',attending:null,remote:null,holiday:null,holidayType:null,position:null};
+ if(n<toN(cfg.yearStart)||n>=toN(cfg.yearEnd))return{...o,status:'outside'};
+ if(w>4)return{...o,status:'weekend'};
+ const hol=x=>cfg.holidays.find(h=>x>=toN(h.from)&&x<=toN(h.to))||null;
+ const sem=cfg.semesters.filter(s=>toN(s.start)<=n).sort((a,b)=>toN(a.start)-toN(b.start)).pop();
+ let c=0;for(let i=toN(sem.start);i<n;i++){if(dow(i)>4)continue;const h=hol(i);if(h&&h.type==='pause')continue;c++}
+ const pos=c%cfg.cycle.length,hh=hol(n);
+ if(hh)return{...o,status:'holiday',holiday:hh.name,holidayType:hh.type,position:hh.type==='pause'?null:pos+1};
+ let a=cfg.cycle[pos];if(sem.starter==='guest')a=a==='host'?'guest':'host';
+ return{...o,status:'school',attending:a,remote:a==='host'?'guest':'host',position:pos+1};
+}
+if(typeof module!=='undefined')module.exports={resolve,CONFIG,addDays,weekStart};
+
+const $=s=>document.querySelector(s),esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const AR=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const S={mode:'today',ws:null,pd:null,names:null};
+const todayISO=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Riyadh'}).format(new Date());
+const last=addDays(CONFIG.yearEnd,-1),clamp=d=>d<CONFIG.yearStart?CONFIG.yearStart:d>last?last:d;
+const O={day:'numeric',month:'long',year:'numeric',timeZone:'UTC'};
+const dt=i=>new Date(i+'T00:00:00Z'),dn=i=>AR[dt(i).getUTCDay()];
+const g=i=>new Intl.DateTimeFormat('ar-u-ca-gregory-nu-latn',O).format(dt(i));
+const hj=i=>{try{return new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura-nu-latn',O).format(dt(i))}catch(e){return''}};
+function detail(iso,today){
+ const i=resolve(iso);let b;
+ if(i.status==='school')b=`<div class="main ${i.attending}"><small>🏫 حضوري في المبنى</small><b>${esc(S.names[i.attending])}</b></div><div class="side ${i.remote}"><small>💻 عن بُعد عبر منصة مدرستي</small><b>${esc(S.names[i.remote])}</b></div>`;
+ else{const t=i.status==='holiday'?(today?'لا توجد دراسة حضورية اليوم – إجازة رسمية':'لا توجد دراسة حضورية – إجازة رسمية')+`<small>${i.holiday}</small>`:i.status==='weekend'?'عطلة نهاية الأسبوع – لا دراسة حضورية':'خارج العام الدراسي 1448–1449هـ';b=`<div class="main hol"><b style="font-size:1.4rem">${t}</b></div>`}
+ return`<div class="hd">📅 ${dn(iso)} · ${g(iso)}<small>${hj(iso)}</small></div>`+b}
+function week(){
+ if(!S.ws)S.ws=weekStart(clamp(todayISO()));let r='';
+ for(let k=0;k<5;k++){const d=addDays(S.ws,k),i=resolve(d),sc=i.status==='school';
+  r+=`<div class="row ${sc?i.attending:'hol'}"><div><b>${dn(d)}</b><small>${g(d)}</small></div><div class="s">${sc?`<b>${esc(S.names[i.attending])}</b><small>حضوري</small>`:`<b>${i.holiday||'خارج العام الدراسي'}</b><small>إجازة</small>`}</div></div>`}
+ return`<div class="hd nav"><button data-w="-7" ${addDays(S.ws,-3)<CONFIG.yearStart?'disabled':''}>→ الأسبوع السابق</button><span>${g(S.ws)} – ${g(addDays(S.ws,4))}</span><button data-w="7" ${addDays(S.ws,7)>last?'disabled':''}>الأسبوع التالي ←</button></div>`+r}
+function render(){
+ if(!S.names)return;$('#res').hidden=false;$('#rst').hidden=false;
+ document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===S.mode));
+ $('#dp').hidden=S.mode!=='date';
+ $('#out').innerHTML=S.mode==='today'?detail(todayISO(),true):S.mode==='date'?(S.pd?detail(S.pd,false):''):week();
+ document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{S.ws=addDays(S.ws,+b.dataset.w);render()})}
+$('#rst').onclick=()=>{$('#a').value='';$('#b').value='';S.names=null;S.pd=null;S.ws=null;S.mode='today';$('#d').value=clamp(todayISO());$('#res').hidden=true;$('#rst').hidden=true;$('#dp').hidden=true;$('#out').innerHTML='';$('#err').textContent='';$('#toast').textContent='';try{localStorage.removeItem('names')}catch(e){}$('#a').focus();scrollTo(0,0)};
+$('#go').onclick=()=>{const a=$('#a').value.trim(),b=$('#b').value.trim();
+ if(!a||!b){$('#err').textContent='يرجى كتابة اسمي المدرستين أولًا';return}
+ $('#err').textContent='';S.names={host:a,guest:b};
+ try{localStorage.setItem('names',JSON.stringify(S.names))}catch(e){}render()};
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;render()});
+$('#d').min=CONFIG.yearStart;$('#d').max=last;$('#d').value=clamp(todayISO());
+$('#dg').onclick=()=>{if($('#d').value){S.pd=$('#d').value;render()}};
+$('#sh').onclick=async()=>{const u=location.href;try{if(navigator.share)await navigator.share({title:'دليل التعليم المدمج',url:u});else await navigator.clipboard.writeText(u);$('#toast').textContent='تمت المشاركة أو النسخ'}catch(e){$('#toast').textContent='انسخ الرابط من شريط العنوان'}};
+try{const s=JSON.parse(localStorage.getItem('names')||'null');if(s){$('#a').value=s.host;$('#b').value=s.guest}}catch(e){}
+</script></body></html>
